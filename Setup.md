@@ -8,7 +8,7 @@ Once you complete Alliance Selection, return to this page to load the Playoff sc
 
 You can change whether and how gatool displays certain information in other screens. Adjust the switches to configure gatool to your specific tastes. You can make adjustments during an event, too. For instance, it is common to disable Sponsors on Announce once all teams have been introduced for the first time.
 
-![](http://gatool.org/images/setup-controls.png)
+![image](https://github.com/arthurlockman/gatool-ui/assets/158981/fd7b512a-2325-4bb5-923f-687e01591464)
 
 On the right hand side are the commonly used configuration options. Here is a summary of how each option works:
 
@@ -33,4 +33,5 @@ At the bottom of the screen, there are two boxes with additional options, organi
 *   **Advanced Event Settings.** These two menus adjust the flow of the playoffs in unusual scenarios. The first option sets the number of non-competing teams that may be included in your team list. This is a rare condition, but if it happens at your event, choose the number of teams that are on the team list that are not competing. The default choice is zero.
 *   **Update Team Data** Use this to fetch updated community-sourced team data from gatool Cloud. gatool automatically loads communuty-sourced team data when you select an event, but if you are working with a partner and you are each entering data into gatool, you can each update half of the teams. When you are both done, you can then load each other's changes. NOTE: If you have unsaved local changes to team data, you will see a notice here asking whether you want to upload those changes to gatool Cloud. You can also discard those local changes.
 
-![Event Flow video](http://gatool.org/images/setup-screen-intro.gif)
+![image](https://github.com/arthurlockman/gatool-ui/assets/158981/f41b0c5a-2fd8-47d7-ba1f-045e537ba2c6)
+
