@@ -1,5 +1,3 @@
-### How do I use gatool?
-
 gatool is organized in tabs. Each tab provides focused information to the user to help with specific aspects of a competition. The basic flow is:
 
 1.  Select your event
