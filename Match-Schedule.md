@@ -1,0 +1,7 @@
+The Match Schedule tab displays the match schedule data. This is up-to-date data from _**FIRST**_. You can always re-load the schedule from the Setup page. The Match Schedule is read only, and it will exapnd to include Playoff matches once they become available. The Match Schedule also shows match results as they become available. Red highlight indicates a Red Alliance win; Blue highlight indicates a Blue Alliance win; and Green highlight indicates a tie. On the left hand side of the table, it also shows predicted and actual match times to help you understand how close to on schedule your event is running.
+
+![image](https://github.com/arthurlockman/gatool-ui/assets/158981/e2b2191c-15f1-45a0-baab-a3b3324be635)
+
+If you need to use gatool at an event that is not connected to the Internet, you can get a schedule report from your Scorekeeper as Excel and upload it here. For more details about the Offline event, see this short video. For playoffs, you'll need to load the initial Playoff schedule from your Scorekeeper and then reload as the rounds complete. Alternatively, you can use Test Match mode for playoffs.
+
+[This video explains how to upload a schedule for offline use](https://youtu.be/RDsRCnChaJY)
