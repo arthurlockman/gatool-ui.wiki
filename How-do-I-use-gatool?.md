@@ -21,6 +21,6 @@ We have included a Practice Event you can use to familiarize yourself with gatoo
 *   **Practice Match Phase 3**: This simulates an event that is half way through Playoffs. You will see scores for half of the Playoff matches, and the Playff Bracket shows results for the completed matches as well as teams assigned to future matches.
 *   **Practice Match Phase 4**: This simulates an event that is complete. You will see scores for all of the Playoff matches, and the Playoff Bracket is completely filled.
 
-![Practice Matches in the match Selection menu](http://gatool.org/images/practice-matches.png)
+![image](https://github.com/arthurlockman/gatool-ui/assets/158981/ee89d13f-e33d-4335-a6e2-3a24d6b5965b)
 
 [If you are disinclined to read the documentation contained in this site, we've got an in-depth training video you can watch on YouTube.](https://www.youtube.com/watch?v=YNqy7gKGzFU)
