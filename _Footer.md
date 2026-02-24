@@ -1,1 +1,1 @@
-© 2017-2025 Arthur Rosa & James Lockman, [FIRST Robotics Team 172 Northern Force](http://www.northernforce.org/) and the [Gorham-Falmouth Alliance for Robotics.](http://gofarmaine.org/) Think Pink!
+© 2017-2026 Arthur Rosa & James Lockman, [FIRST Robotics Team 172 Northern Force](http://www.northernforce.org/) and the [Gorham-Falmouth Alliance for Robotics.](http://gofarmaine.org/) Think Pink!
